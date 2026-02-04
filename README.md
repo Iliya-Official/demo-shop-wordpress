@@ -22,9 +22,6 @@ A demo e-commerce website built with WordPress as a portfolio project.
 ### Homepage Hero
 ![Hero](screenshots/hero.png)
 
-## Live Demo
-Local environment (XAMPP)  
-Available on request or via screen recording.
-
 ## Notes
 This project focuses on customization, layout structuring, and real-world WordPress e-commerce setup rather than theme development from scratch.
+
